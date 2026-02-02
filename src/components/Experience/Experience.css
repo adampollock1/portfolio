@@ -1,0 +1,145 @@
+.experience {
+  background: var(--bg-primary);
+}
+
+.experience__timeline {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.experience__item {
+  display: flex;
+  gap: 24px;
+  position: relative;
+}
+
+.experience__marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.experience__dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent-gradient);
+  border: 3px solid var(--bg-primary);
+  box-shadow: 0 0 0 3px var(--accent-primary);
+  z-index: 1;
+}
+
+.experience__line {
+  width: 2px;
+  flex: 1;
+  background: linear-gradient(
+    180deg,
+    var(--accent-primary) 0%,
+    var(--border-color) 100%
+  );
+  margin-top: 8px;
+}
+
+.experience__content {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  margin-bottom: 32px;
+  flex: 1;
+  transition: all var(--transition-normal);
+}
+
+.experience__content:hover {
+  border-color: var(--border-color-hover);
+  transform: translateX(8px);
+}
+
+.experience__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.experience__company {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.experience__role {
+  font-size: 1rem;
+  color: var(--accent-primary-hover);
+  font-weight: 500;
+}
+
+.experience__period {
+  font-size: 0.875rem;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+  padding: 6px 12px;
+  background: var(--bg-secondary);
+  border-radius: 50px;
+}
+
+.experience__description {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.experience__technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.experience__tech {
+  padding: 6px 12px;
+  background: rgba(99, 102, 241, 0.1);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 50px;
+  font-size: 0.8rem;
+  color: var(--accent-primary-hover);
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .experience__item {
+    gap: 16px;
+  }
+
+  .experience__content {
+    padding: 20px;
+  }
+
+  .experience__header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .experience__period {
+    align-self: flex-start;
+  }
+
+  .experience__content:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .experience__marker {
+    display: none;
+  }
+
+  .experience__content {
+    margin-bottom: 16px;
+  }
+}
